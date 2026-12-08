@@ -5,6 +5,8 @@
 
 PC Engine / TurboGrafx-16 for the Tang Nano 20K.
 
+> **Looking for the Icepi Zero 45F version?** PCEHero has CD-ROM² games with CD audio, the Arcade Card, saves, a mixer and more: **[PCEHero — Version 1.0](https://github.com/terracide303/PCEHero-Release)**.
+
 <p align="center">
   <img src="images/raiden.jpg" width="49%" alt="Raiden title screen">
   <img src="images/salamander.jpg" width="49%" alt="Salamander title screen">
