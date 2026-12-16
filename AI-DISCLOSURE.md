@@ -1,6 +1,6 @@
 # AI disclosure
 
-I want to be fully transparent about how PCEHeroTN is made.
+This page says how PCEHeroTN is made.
 
 ## These are ports
 
@@ -16,7 +16,7 @@ I stand on the shoulders of giants, and all the credit goes to them. The full li
 
 ## I use Claude
 
-I use Claude (Anthropic's AI, through Claude Code) wherever I can, because it lets me bring more cores to this platform than I could on my own. Claude wrote most of the code, the changes to the Pico firmware and these pages. By my honest estimate that is roughly 80% of the work. What I do:
+I use Claude (Anthropic's AI, through Claude Code) wherever I can, because it lets me bring more cores to this platform than I could on my own. Claude wrote most of the code and these pages. By my honest estimate that is roughly 80% of the work. What I do:
 
 - decide what to build, and in what order
 - run every build on real hardware (the Tang Nano 20K)
@@ -25,7 +25,7 @@ I use Claude (Anthropic's AI, through Claude Code) wherever I can, because it le
 
 ## How well it is tested
 
-I do this as well and as honestly as I can. The Known issues list in the [README](README.md) says what is not working or not tested, and [CHANGES.md](CHANGES.md) says what changed. I do not claim anything that I have not seen working. AI-written code can contain mistakes that I did not notice. If you find one, please open an issue.
+The Known issues list in the [README](README.md) says what is not working or not tested, and [CHANGES.md](CHANGES.md) says what changed. I do not claim anything that I have not seen working. AI-written code can contain mistakes that I did not notice. If you find one, please open an issue.
 
 ## The commits are the record
 

@@ -7,7 +7,7 @@ Downloads and docs (this page) | [Release RC1](https://github.com/terracide303/P
 
 PC Engine / TurboGrafx-16 for the Tang Nano 20K.
 
-> Looking for the Icepi Zero 45F version? PCEHero has CD-ROM² games with CD audio, the Arcade Card, saves, a mixer and more: [PCEHero - Version 1.0](https://github.com/terracide303/PCEHero-Release).
+> Looking for the Icepi Zero 45F version? PCEHero has CD-ROM² games with CD audio, the Arcade Card, saves and a mixer: [PCEHero - Version 1.0](https://github.com/terracide303/PCEHero-Release).
 
 <p align="center">
   <img src="images/raiden.jpg" width="49%" alt="Raiden title screen">
@@ -15,10 +15,7 @@ PC Engine / TurboGrafx-16 for the Tang Nano 20K.
 </p>
 <p align="center"><i>Raiden and Salamander on a Tang Nano 20K, photographed from the TV.</i></p>
 
-RC3 fixes the graphics glitches that paused RC2, and brings everything RC2 had:
-CRT scanlines, turbo, the S1 menu button, Reset in the menu. New: it runs faster, and a
-Colours option. RC3 needs a Pico: running on just the Tang (BL616) is not tested yet.
-All changes: [CHANGES.md](CHANGES.md).
+RC3 fixes the graphics glitches that paused RC2 and has everything RC2 had: CRT scanlines, turbo, the S1 menu button and Reset in the menu. It also runs faster and has a Colours option. RC3 needs a Pico. I haven't tested it on just the Tang (BL616). All changes are in [CHANGES.md](CHANGES.md).
 
 ## RC1 to RC3
 
@@ -57,16 +54,12 @@ More detail: [CHANGES.md](CHANGES.md).
 | `previous/PCEHeroTN_RC1.fs` | The previous release, for reference |
 | `PCEHeroTN_RC3_source.zip` | The source code of RC3 |
 
-The source zip builds `PCEHeroTN_RC3.fs` exactly: unzip it and run
-`gw_sh build_nano.tcl` in that folder (Gowin EDA). `LICENCES.md` inside says
-which parts carry which licence.
+The source zip builds `PCEHeroTN_RC3.fs` exactly: unzip it and run `gw_sh build_nano.tcl` in that folder (Gowin EDA). `LICENCES.md` inside says which part has which licence.
 
 ## Install
 
 Step 1. The Pico firmware (once).
-Hold the BOOTSEL button on the Pico and plug it into your computer.
-A drive called `RPI-RP2` appears. Copy `fpga_companion_msp20k_gamepad_setup.uf2` onto it.
-The Pico restarts by itself.
+Hold the BOOTSEL button on the Pico and plug it into your computer. A drive called `RPI-RP2` appears. Copy `fpga_companion_msp20k_gamepad_setup.uf2` onto it. The Pico restarts by itself.
 
 Step 2. The core.
 Plug the Tang Nano into your computer and run:
@@ -78,14 +71,11 @@ openFPGALoader -b tangnano20k -f PCEHeroTN_RC3.fs
 This writes it to the board's flash, so it stays after you unplug.
 
 Step 3. Games.
-Make a folder called `PCE` on the SD card and put your `.pce` files in it.
-Put the card in the Tang Nano's SD slot.
+Make a folder called `PCE` on the SD card and put your `.pce` files in it. Put the card in the Tang Nano's SD slot.
 
 ## Play
 
-Power up. You see colour bars until you pick a game.
-Press S1 on the Tang (or F12 on a keyboard) to open the menu,
-go to the `PCE` folder and choose a game.
+Power up. You see colour bars until you pick a game. Press S1 on the Tang (or F12 on a keyboard) to open the menu, go to the `PCE` folder and choose a game.
 
 Two players: plug in a second USB pad.
 
@@ -96,8 +86,7 @@ Two players: plug in a second USB pad.
 
 ## DB9 joystick
 
-On the MiSTeryShield20k you can plug a classic DB9 joystick (Atari / Amiga style) into
-its DB9 port. It works as player 1, together with a USB pad.
+On the MiSTeryShield20k you can plug a classic DB9 joystick (Atari / Amiga style) into its DB9 port. It works as player 1, together with a USB pad.
 
 - Stick: up, down, left, right
 - Fire 1: button I
@@ -105,7 +94,7 @@ its DB9 port. It works as player 1, together with a USB pad.
 
 These joysticks have no Run (start) button. Press S2 on the Tang to start the game.
 
-Please tell us if both fire buttons work for you.
+Please tell me if both fire buttons work for you.
 
 ## Scanlines
 
@@ -114,18 +103,11 @@ Please tell us if both fire buttons work for you.
 </p>
 <p align="center"><i>Aero Blasters, plain (left) and CRT-Lite (right). What the core outputs, not a photo.</i></p>
 
-Menu > Scanlines: CRT-Lite. It draws each line like the beam of an old CRT TV:
-thin lines with dark gaps in dark parts, wide lines in bright parts. So the picture does
-not get darker. Games run the same with it on or off.
+Menu > Scanlines: CRT-Lite. It draws each line like the beam of an old CRT TV: thin lines with dark gaps in dark parts, wide lines in bright parts. So the picture does not get darker. Games run the same with it on or off.
 
 ## Colours
 
-Menu > Colours:
-
-- Original (default): the MiSTer colour table, a bit softer.
-- Raw RGB: a bit brighter, the RC1 look.
-
-With Scanlines on CRT-Lite, Colours has no effect: the picture always uses Raw RGB.
+Menu > Colours has two settings. Original is the default and uses the MiSTer colour table, which is a bit softer. Raw RGB is a bit brighter and is the RC1 look. With Scanlines on CRT-Lite, Colours has no effect and the picture always uses Raw RGB.
 
 ## Turbo
 
@@ -141,13 +123,11 @@ Menu > Controller: 2 Turbo. Then:
 - R: turbo II (fast)
 - Your normal I and II buttons: no turbo
 
-Works on both pads. If turbo does nothing, use Setup Gamepad and set the buttons
-it calls Button III, Button IV, L and R.
+Works on both pads. If turbo does nothing, use Setup Gamepad and set the buttons it calls Button III, Button IV, L and R.
 
 ## Known issues
 
-- Needs a Pico. Running on just the Tang Nano (its own BL616 chip) is not tested
-  with RC3.
+- Needs a Pico. I haven't tested RC3 on just the Tang Nano (its own BL616 chip).
 - A few games do not start yet, for example Street Fighter II.
 - HuCards only. No CD-ROM games and no SuperGrafx.
 - Switching Scanlines moves the picture 2 lines up or down.
@@ -155,18 +135,13 @@ it calls Button III, Button IV, L and R.
 
 ## Gamepad does not work?
 
-The Pico firmware in this repo is our own custom build with an extra
-Setup Gamepad menu. This breaks the idea of one neutral firmware for all cores (it
-adds PC Engine button names to every core's menu), so it is meant for beta testing only.
+The Pico firmware in this repo is my own build, with an extra Setup Gamepad menu. That breaks the idea of one neutral firmware for all cores, because it adds PC Engine button names to every core's menu. So it is for beta testing only.
 
-Use Setup Gamepad at the bottom of the menu, and press each button it asks for.
-ESC on the keyboard skips one. The PC Engine only needs the first 8.
-Remove Gamepad Setup puts a pad back to normal. The setup is kept after power-off.
+Use Setup Gamepad at the bottom of the menu and press each button it asks for. ESC on the keyboard skips one. The PC Engine only needs the first 8. Remove Gamepad Setup puts a pad back to normal. The setup is kept after power-off.
 
 ## Credits
 
-This builds on the work of Torlus, the MiSTer and MiST teams, Alastair M. Robinson, Till Harbaum, MiSTle-Dev and others.
-See [CREDITS.md](CREDITS.md).
+This builds on the work of Torlus, the MiSTer and MiST teams, Alastair M. Robinson, Till Harbaum, MiSTle-Dev and others. See [CREDITS.md](CREDITS.md).
 
 ## Community and support
 
@@ -178,8 +153,8 @@ See [CREDITS.md](CREDITS.md).
 
 These are ports. I did not invent any of this. The PC Engine core grows from [Torlus's FPGAPCE](https://github.com/Torlus/FPGAPCE), the [MiSTer TurboGrafx16 core](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) and the [MiST TurboGrafx16 core](https://github.com/mist-devel/TurboGrafx16_FPGA); the framework, menu and firmware belong to [MiSTle-Dev](https://github.com/MiSTle-Dev) and Till Harbaum and the people behind FPGA-Companion; the PC Engine and its games are NEC's, Hudson's and the game makers'. I stand on the shoulders of giants, and all the credit goes to them (see [CREDITS.md](CREDITS.md)). My part is to bring their work to one more platform, the Tang Nano 20K.
 
-I use Claude, Anthropic's AI (through Claude Code), wherever I can to get more cores onto this platform. Claude wrote most of the code, the changes to the Pico firmware and these pages: by my honest estimate roughly 80% of the work. I decide what gets built, run every build on real hardware, test as well as I can, and correct what is wrong.
+I use Claude, Anthropic's AI (through Claude Code), wherever I can to get more cores onto this platform. Claude wrote most of the code and these pages: by my honest estimate roughly 80% of the work. I decide what gets built, run every build on real hardware, test as well as I can, and correct what is wrong.
 
-I do this as well and as honestly as I can. The "Known issues" list above is the truth as far as I know it, and the CHANGES file says what is in and what is not. AI-written code can contain mistakes I did not catch, so please tell me when something is wrong.
+The Known issues list above is what I know. [CHANGES.md](CHANGES.md) says what changed. AI-written code can contain mistakes I did not catch, so please tell me if something is wrong.
 
-I want to be fully transparent: the commits show how much Claude did. The recent commits in this repository (from Release Candidate 2 on, 5 October 2026) carry a `Co-Authored-By: Claude` line; the first ten commits, from the Release Candidate 1 time, do not. So `git log` is the honest record. Full text: [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
+The commits show how much Claude did. The recent commits in this repository (from Release Candidate 2 on, 5 October 2026) carry a `Co-Authored-By: Claude` line; the first ten commits, from the Release Candidate 1 time, do not. So `git log` is the honest record. Full text: [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
