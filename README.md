@@ -1,6 +1,6 @@
 # PCEHeroTN - Beta (Release Candidate 3)
 
-Downloads and docs (this page) | [Release RC1](https://github.com/terracide303/PCEHeroTN-Beta/releases/tag/rc1) | [PCEHero, the Icepi Zero 45F version](https://github.com/terracide303/PCEHero-Release)
+Downloads and docs (this page) | [Source code](https://github.com/terracide303/PCEHeroTN-Source) | [Release RC1](https://github.com/terracide303/PCEHeroTN-Beta/releases/tag/rc1) | [PCEHero, the Icepi Zero 45F version](https://github.com/terracide303/PCEHero-Release)
 
 [![Support me on Ko-fi](https://img.shields.io/badge/Support%20me%20on%20Ko--fi-%E2%98%95-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/terracide)
 *This is free and always will be: no paywall, no catch. I build it in my spare time and don't earn a cent from it. If it saved you an evening or brought your gear back to life, a coffee on [Ko-fi](https://ko-fi.com/terracide) would honestly help me a lot to keep going.*
@@ -54,7 +54,7 @@ More detail: [CHANGES.md](CHANGES.md).
 | `previous/PCEHeroTN_RC1.fs` | The previous release, for reference |
 | `PCEHeroTN_RC3_source.zip` | The source code of RC3 |
 
-The source zip builds `PCEHeroTN_RC3.fs` exactly: unzip it and run `gw_sh build_nano.tcl` in that folder (Gowin EDA). `LICENCES.md` inside says which part has which licence.
+The source zip builds `PCEHeroTN_RC3.fs` exactly: unzip it and run `gw_sh build_nano.tcl` in that folder (Gowin EDA). `LICENCES.md` inside says which part has which licence. The same source, with the commit history, is in the repository [PCEHeroTN-Source](https://github.com/terracide303/PCEHeroTN-Source); the zip here is the RC3 snapshot.
 
 ## Install
 
